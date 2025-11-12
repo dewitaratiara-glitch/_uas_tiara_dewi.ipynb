@@ -1,1 +1,0 @@
-# _uas_tiara_dewi.ipynb
